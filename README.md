@@ -2,7 +2,7 @@
 
 An end-to-end machine learning app that predicts telecom customer churn, explains **why** a customer is at risk using **SHAP**, and calculates whether offering a retention discount generates positive expected ROI.
 
-**Live App:** [Try the Retention Simulator](YOUR_LIVE_URL)
+**Live App:** https://customer-churn-retention-simulator-egwxavgxaql9pwxrwuqi9h.streamlit.app/
 
 ## Problem Statement
 Acquiring a new customer is more expensive than keeping an existing one—yet giving discounts to every customer wastes budget on people who would have stayed anyway. This project predicts churn probability and optimizes the decision threshold using business economics.
