@@ -1,7 +1,7 @@
 streamlit
 pandas
-numpy
-scikit-learn
+numpy<2.3
+scikit-learn==1.6.1
 lightgbm
 shap
 joblib
